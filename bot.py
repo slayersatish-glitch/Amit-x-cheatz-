@@ -17,7 +17,7 @@ from telegram.ext import (
 # CONFIG
 # =========================================================
 
-BOT_TOKEN = "8848945038:AAHLv9CojnYH3xof0dQ_s3-m4jMftYSqClo"
+BOT_TOKEN = "8848945038:AAG5yPr4rp25v-CyZKjzFNFiC3bJwdwtQyE"
 
 ADMIN_ID = 8187601070
 ADMIN_USERNAME = "@FFH4X4MIT"
